@@ -12,7 +12,7 @@
   </div>
   <div class="actions">
     <form method="get" action="/activity">
-      <select name="plan_id" onchange="this.form.submit()">
+      <select name="plan_id" aria-label="Filter by backup plan" onchange="this.form.submit()">
         <option value="">All plans</option>
         {% for plan in plans %}
           <option value="{{ plan.id }}" {{ 'selected' if selected_plan == plan.id }}>{{ plan.name }}</option>
